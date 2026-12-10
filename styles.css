@@ -193,9 +193,11 @@ body {
   outline-offset: 4px;
 }
 
-.socialLink img {
+.socialLink svg {
+  width: 33px;
   height: 33px;
   display: block;
+  color: #ffffff;
   filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.35));
   transition: transform 0.2s ease;
   will-change: transform;
@@ -219,7 +221,7 @@ body {
   }
 }
 
-.socialLink:hover img {
+.socialLink:hover svg {
   animation: tilt-shaking 0.35s ease-in-out;
 }
 
