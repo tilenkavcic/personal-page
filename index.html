@@ -1,15 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
     <title>Tilen Kavčič</title>
     <meta
       name="description"
       content="Software Engineer at DevRev with a master's degree in Computer and Information Science from the University of Ljubljana, specializing in Artificial Intelligence."
     />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" type="text/css" href="styles.css" />
-    <script type="text/javascript" src="index.js"></script>
-    <meta name="theme-color" content="#fff" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="index.js" defer></script>
+    <meta name="theme-color" content="#4a7ec7" />
     <meta name="msapplication-TileColor" content="#da532c" />
 
     <!-- Favicon -->
@@ -17,7 +18,6 @@
     <link rel="icon" type="image/png" sizes="32x32" href="photos/favicon/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="photos/favicon/favicon-16x16.png" />
     <link rel="manifest" href="photos/favicon/site.webmanifest" />
-    <link rel="mask-icon" href="photos/favicon/safari-pinned-tab.svg" color="#5bbad5" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -29,30 +29,117 @@
     ></script>
   </head>
   <body>
-    <div class="bgGradient" aria-hidden="true"></div>
-    <div class="header">
-      <a href="https://github.com/tilenkavcic" target="_blank" class="socialLink"
+    <div class="parallaxLayer parallaxLayer--sky" aria-hidden="true">
+      <img src="photos/parallax/layer-0-sky.avif" width="1336" height="748" alt="" fetchpriority="high" decoding="sync" />
+    </div>
+    <div class="parallaxLayer parallaxLayer--far" aria-hidden="true">
+      <img src="photos/parallax/layer-1-far-peaks.avif" width="1336" height="748" alt="" decoding="sync" />
+    </div>
+    <div class="parallaxMist parallaxMist--far" aria-hidden="true"></div>
+
+    <header class="header">
+      <a href="https://github.com/tilenkavcic" target="_blank" rel="noopener noreferrer" class="socialLink"
         ><img id="github" alt="GitHub" src="photos/github-logo-white.png"
       /></a>
-      <a href="https://www.linkedin.com/in/tilenkavcic" target="_blank" class="socialLink"
+      <a href="https://www.linkedin.com/in/tilenkavcic" target="_blank" rel="noopener noreferrer" class="socialLink"
         ><img id="linkedin" alt="LinkedIn" src="photos/linkedin-logo-white.png"
       /></a>
-    </div>
+    </header>
 
-    <div class="contentLength"></div>
-    <div class="mainTextContainer">
-      <div
-        class="mainText transition-text"
-        role="button"
-        tabindex="0"
-        aria-label="Copy email address"
-        onclick="copyDivToClipboard(event)"
-      >
-        HEY<span class="mainTextEnding">@TILENKAVCIC.COM</span>
+    <div class="parallaxLayer parallaxLayer--mid" aria-hidden="true">
+      <img src="photos/parallax/layer-2-mid-ridges.avif" width="1336" height="748" alt="" decoding="sync" />
+    </div>
+    <div class="parallaxMist parallaxMist--mid" aria-hidden="true"></div>
+    <div class="parallaxLayer parallaxLayer--fg" aria-hidden="true">
+      <img src="photos/parallax/layer-3-foreground.avif" width="1336" height="748" alt="" decoding="sync" />
+    </div>
+    <div class="parallaxVignette" aria-hidden="true"></div>
+
+    <main>
+      <div class="mainTextContainer">
+        <div
+          class="mainText"
+          role="button"
+          tabindex="-1"
+          aria-hidden="true"
+          aria-label="Copy email address"
+        >
+          HEY<span class="mainTextEnding">@TILENKAVCIC.COM</span>
+          <span class="copyHint" aria-hidden="true">Click to copy</span>
+        </div>
       </div>
-    </div>
 
-    <div class="emailCopiedAlert">
+      <div class="scrollContainer">
+        <button type="button" class="scrollButton" aria-label="Scroll down to explore">
+          <span class="scrollAnimation" aria-hidden="true"></span>
+          <span class="scrollCaption">Scroll</span>
+        </button>
+      </div>
+
+      <div class="linksContainer">
+        <div class="projectsWrapper">
+          <div class="inactiveWrapper">
+            <div class="inactivePopover">
+              <a href="https://odvetni.vercel.app" target="_blank" rel="noopener noreferrer" class="linksComponent frostedBox">
+                <div class="linksHeader">
+                  <img src="photos/odvetni-logo.png" alt="Odvetni logo" class="logo" />
+                  <h2 class="linksTitle">Odvetni</h2>
+                </div>
+                <p class="linksDescription">Legal help from the Slovenian AI-powered assistant.</p>
+              </a>
+              <a href="https://fast-link.vercel.app" target="_blank" rel="noopener noreferrer" class="linksComponent frostedBox">
+                <div class="linksHeader">
+                  <img src="photos/the-fast-link-logo1.png" alt="The Fast Link logo" class="logo" />
+                  <h2 class="linksTitle">The Fast Link</h2>
+                </div>
+                <p class="linksDescription">
+                  Get your podcast heard. We generate subscribe-worthy links for any podcasting app.
+                </p>
+              </a>
+            </div>
+            <button type="button" class="inactiveTrigger" aria-expanded="false" aria-label="Toggle past projects">
+              <span class="inactiveTriggerText">Past projects</span>
+              <svg
+                class="inactiveChevron"
+                viewBox="0 0 24 24"
+                width="14"
+                height="14"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                fill="none"
+                aria-hidden="true"
+              >
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="activeProjects">
+            <a href="https://www.meloan.si" target="_blank" rel="noopener noreferrer" class="linksComponent frostedBox">
+              <div class="linksHeader">
+                <img src="photos/meloan-logo.png" alt="MeLoan logo" class="logo" />
+                <h2 class="linksTitle">MeLoan</h2>
+                <span class="linksSubtitle">Co-founder</span>
+              </div>
+              <p class="linksDescription">Get your personalized mortgage offer from any bank in one place.</p>
+            </a>
+            <a href="https://autoclear.eu/" target="_blank" rel="noopener noreferrer" class="linksComponent frostedBox">
+              <div class="linksHeader">
+                <img src="photos/autoclear-logo.svg" alt="Autoclear logo" class="logo" />
+                <h2 class="linksTitle">Autoclear</h2>
+              </div>
+              <p class="linksDescription">
+                Smart cross-border used vehicle aggregator with import duty and DMV calculation.
+              </p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <div class="emailCopiedAlert" role="status" aria-live="polite">
       <svg
         xmlns="http://www.w3.org/2000/svg"
         class="icon icon-tabler icon-tabler-clipboard-check"
@@ -70,73 +157,7 @@
         <path d="M9 3m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z" />
         <path d="M9 14l2 2l4 -4" />
       </svg>
-      <span style="margin-left: 5px"> Email successfully copied! </span>
-    </div>
-
-    <div class="scrollContainer">
-      <div class="scrollAnimation"></div>
-    </div>
-
-    <div class="linksContainer">
-      <div class="projectsWrapper">
-        <div class="inactiveWrapper">
-          <div class="inactivePopover">
-            <a href="https://odvetni.vercel.app" target="_blank" rel="noopener noreferrer" class="linksComponent frostedBox">
-              <div class="linksHeader">
-                <img src="photos/odvetni-logo.png" alt="Odvetni logo" class="logo" />
-                <h2 class="linksTitle">Odvetni</h2>
-              </div>
-              <p class="linksDescription">Legal help from the Slovenian AI-powered assistant.</p>
-            </a>
-            <a href="https://fast-link.vercel.app" target="_blank" rel="noopener noreferrer" class="linksComponent frostedBox">
-              <div class="linksHeader">
-                <img src="photos/the-fast-link-logo1.png" alt="The Fast Link logo" class="logo" />
-                <h2 class="linksTitle">The Fast Link</h2>
-              </div>
-              <p class="linksDescription">
-                Get your podcast heard. We generate subscribe-worthy links for any podcasting app.
-              </p>
-            </a>
-          </div>
-          <button type="button" class="inactiveTrigger" aria-expanded="false" aria-label="Toggle past projects">
-            <span class="inactiveTriggerText">Past projects</span>
-            <svg
-              class="inactiveChevron"
-              viewBox="0 0 24 24"
-              width="14"
-              height="14"
-              stroke="currentColor"
-              stroke-width="2.2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              fill="none"
-              aria-hidden="true"
-            >
-              <polyline points="6 9 12 15 18 9"></polyline>
-            </svg>
-          </button>
-        </div>
-
-        <div class="activeProjects">
-          <a href="https://www.meloan.si" target="_blank" rel="noopener noreferrer" class="linksComponent frostedBox">
-            <div class="linksHeader">
-              <img src="photos/meloan-logo.png" alt="MeLoan logo" class="logo" />
-              <h2 class="linksTitle">MeLoan</h2>
-              <span class="linksSubtitle">Co-founder</span>
-            </div>
-            <p class="linksDescription">Get your personalized mortgage offer from any bank in one place.</p>
-          </a>
-          <a href="https://autoclear.eu/" target="_blank" rel="noopener noreferrer" class="linksComponent frostedBox">
-            <div class="linksHeader">
-              <img src="photos/autoclear-logo.svg" alt="Autoclear logo" class="logo" />
-              <h2 class="linksTitle">Autoclear</h2>
-            </div>
-            <p class="linksDescription">
-              Smart cross-border used vehicle aggregator with import duty and DMV calculation.
-            </p>
-          </a>
-        </div>
-      </div>
+      <span class="emailCopiedText">Email successfully copied!</span>
     </div>
   </body>
 </html>
